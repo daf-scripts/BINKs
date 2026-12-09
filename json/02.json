@@ -1,0 +1,231 @@
+{
+  "extraction": {
+    "id": "02",
+    "sources": [],
+    "image_bytes": 368,
+    "fields": {
+      "identifier": {
+        "offset": "0x000",
+        "category": "identity",
+        "dec": "2",
+        "hex": "0x00000002"
+      },
+      "sizeof_binkey": {
+        "offset": "0x004",
+        "category": "structure",
+        "dec": "364",
+        "hex": "0x0000016C"
+      },
+      "header_dwords": {
+        "offset": "0x008",
+        "category": "structure",
+        "dec": "7",
+        "hex": "0x00000007"
+      },
+      "checksum": {
+        "offset": "0x00C",
+        "category": "integrity",
+        "dec": "2174850469",
+        "hex": "0x81A195A5"
+      },
+      "version": {
+        "offset": "0x010",
+        "category": "format",
+        "dec": "19980206",
+        "hex": "0x0130DFAE"
+      },
+      "key_dwords": {
+        "offset": "0x014",
+        "category": "structure",
+        "dec": "12",
+        "hex": "0x0000000C"
+      },
+      "hash_bits": {
+        "offset": "0x018",
+        "category": "key_format",
+        "dec": "28",
+        "hex": "0x0000001C"
+      },
+      "sig_bits": {
+        "offset": "0x01C",
+        "category": "key_format",
+        "dec": "55",
+        "hex": "0x00000037"
+      },
+      "p": {
+        "offset": "0x020",
+        "category": "field",
+        "dec": "37392568050767930319799988287205396758117017539972057881598316494924185591542182483195697473804013824755052059608001",
+        "hex": "0xF2F1C54EB7F01DED40C52AF55D4994D53D78C425292A91344D6A1D20BE292045776AC9CA3D4D2337348E2177304CC3C1"
+      },
+      "a": {
+        "offset": "0x050",
+        "category": "curve",
+        "dec": "1",
+        "hex": "0x1"
+      },
+      "b": {
+        "offset": "0x080",
+        "category": "curve",
+        "dec": "0",
+        "hex": "0x0"
+      },
+      "gx": {
+        "offset": "0x0B0",
+        "category": "generator",
+        "dec": "12945521200488607599028656523227600834645282385529945429027333942356897353457141653432411062448887162429396839725905",
+        "hex": "0x541BD6F01E811D44308971A014A08DDA42F97D1F2FE0D104946D4C7E3B02583D30F6A2816BD9AF6120CC74DF0D327B51"
+      },
+      "gy": {
+        "offset": "0x0E0",
+        "category": "generator",
+        "dec": "28848503114551943942613290154239739502710619007562434518751494790901286961962988591861282401800949710517326509814280",
+        "hex": "0xBB6EB8C546C6F1FDC55BEF78A28C6B238225F9A79C85DADF5679E251B16775EE1A44FA0FB6F7157E49DFC511B014B208"
+      },
+      "kx": {
+        "offset": "0x110",
+        "category": "public_key",
+        "dec": "32203872504800826193860578257942098817761632037322936149898772567823772721868451723895290957871284796960470523979193",
+        "hex": "0xD13B9794F20DFE26B8F1029330695244C3762C5F7CA58CC3DE6015967384D7C9F6618C27C34AC6DEF764AE8EE3EC25B9"
+      },
+      "ky": {
+        "offset": "0x140",
+        "category": "public_key",
+        "dec": "29602813656567751793759332218082879597530452170215742929397002601119577441784146888237119786583675093403524212008308",
+        "hex": "0xC055572B8B15FD56658C0BF146CBA480D8E685BCC27A8AC6269FE3B399673682046580C3C4E5E45229262CE86E792574"
+      }
+    }
+  },
+  "interpretation": {
+    "layout": "BINK1998",
+    "family": "BINK1998 (98/ME/NT/2000/XP x86)",
+    "parameter_bits": 384,
+    "version_date": "1998-02-06",
+    "field": {
+      "p_bits": 384,
+      "p_mod_4": 1
+    },
+    "curve": {
+      "equation": "y^2 = x^3 + x (mod p)",
+      "j_invariant": 1728,
+      "class": "ordinary, complex multiplication by Z[i]"
+    },
+    "key_payload": {
+      "used_bits": 83,
+      "capacity_bits": 114,
+      "remaining_bits": 31
+    }
+  },
+  "validation": {
+    "verdict": "accepted",
+    "gates": [
+      {
+        "check": "checksum",
+        "pass": true,
+        "detail": "DWORDs 0x004..0x16F sum to 0 mod 2^32"
+      },
+      {
+        "check": "p_odd",
+        "pass": true,
+        "detail": "p is odd and greater than 3"
+      },
+      {
+        "check": "p_prime",
+        "pass": true,
+        "detail": "strong probable prime to bases 2..53 (Miller-Rabin)"
+      },
+      {
+        "check": "a_in_field",
+        "pass": true,
+        "detail": "a < p"
+      },
+      {
+        "check": "b_in_field",
+        "pass": true,
+        "detail": "b < p"
+      },
+      {
+        "check": "curve_nonsingular",
+        "pass": true,
+        "detail": "4a^3 + 27b^2 != 0 (mod p)"
+      },
+      {
+        "check": "g_in_field",
+        "pass": true,
+        "detail": "Gx < p and Gy < p"
+      },
+      {
+        "check": "g_on_curve",
+        "pass": true,
+        "detail": "Gy^2 = Gx^3 + a*Gx + b (mod p)"
+      },
+      {
+        "check": "g_not_order_2",
+        "pass": true,
+        "detail": "Gy != 0"
+      },
+      {
+        "check": "k_in_field",
+        "pass": true,
+        "detail": "Kx < p and Ky < p"
+      },
+      {
+        "check": "k_on_curve",
+        "pass": true,
+        "detail": "Ky^2 = Kx^3 + a*Kx + b (mod p)"
+      },
+      {
+        "check": "k_not_order_2",
+        "pass": true,
+        "detail": "Ky != 0"
+      }
+    ],
+    "reports": [
+      {
+        "check": "version_is_date",
+        "pass": true,
+        "detail": "19980206 reads as 1998-02-06"
+      },
+      {
+        "check": "version_is_family_stamp",
+        "pass": true,
+        "detail": "19980206 is the BINK1998 stamp"
+      },
+      {
+        "check": "hash_bits_fit_key",
+        "pass": true,
+        "detail": "0 < 28 <= 384"
+      },
+      {
+        "check": "sig_bits_fit_key",
+        "pass": true,
+        "detail": "0 < 55 <= 384"
+      },
+      {
+        "check": "bit_lengths_are_family_values",
+        "pass": true,
+        "detail": "hash 28, signature 55"
+      },
+      {
+        "check": "p_fills_key_width",
+        "pass": true,
+        "detail": "p has 384 of 384 bits"
+      },
+      {
+        "check": "curve_is_family_shape",
+        "pass": true,
+        "detail": "a = 1, b = 0"
+      },
+      {
+        "check": "key_payload_fits",
+        "pass": true,
+        "detail": "83 <= 114"
+      },
+      {
+        "check": "k_is_not_plus_minus_g",
+        "pass": true,
+        "detail": "K != G and K != -G"
+      }
+    ]
+  }
+}

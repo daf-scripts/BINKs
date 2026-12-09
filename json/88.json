@@ -1,0 +1,251 @@
+{
+  "extraction": {
+    "id": "88",
+    "sources": [
+      "en_fr_de_it_ja_office_multi-language_pack_2007_x64_x86_dvd_x12-34254.iso",
+      "en_office_2007_proofing_tools_x86_dvd_x12-70398.iso",
+      "en_office_access_2007_cd_x12-19202.iso",
+      "en_office_enterprise_2007_dvd_vl_x12-19574.iso",
+      "en_office_enterprise_2007_united_states_x86_cd_481472.iso",
+      "en_office_ultimate_2007_dvd_x12-22244.iso",
+      "en_office_ultimate_2007_united_states_x86_dvd_480625.iso"
+    ],
+    "image_bytes": 488,
+    "fields": {
+      "identifier": {
+        "offset": "0x000",
+        "category": "identity",
+        "dec": "136",
+        "hex": "0x00000088"
+      },
+      "sizeof_binkey": {
+        "offset": "0x004",
+        "category": "structure",
+        "dec": "484",
+        "hex": "0x000001E4"
+      },
+      "header_dwords": {
+        "offset": "0x008",
+        "category": "structure",
+        "dec": "9",
+        "hex": "0x00000009"
+      },
+      "checksum": {
+        "offset": "0x00C",
+        "category": "integrity",
+        "dec": "1647900120",
+        "hex": "0x6238F5D8"
+      },
+      "version": {
+        "offset": "0x010",
+        "category": "format",
+        "dec": "20020420",
+        "hex": "0x01317CC4"
+      },
+      "key_dwords": {
+        "offset": "0x014",
+        "category": "structure",
+        "dec": "16",
+        "hex": "0x00000010"
+      },
+      "hash_bits": {
+        "offset": "0x018",
+        "category": "key_format",
+        "dec": "31",
+        "hex": "0x0000001F"
+      },
+      "sig_bits": {
+        "offset": "0x01C",
+        "category": "key_format",
+        "dec": "62",
+        "hex": "0x0000003E"
+      },
+      "auth_bits": {
+        "offset": "0x020",
+        "category": "key_format",
+        "dec": "10",
+        "hex": "0x0000000A"
+      },
+      "pid_bits": {
+        "offset": "0x024",
+        "category": "key_format",
+        "dec": "20",
+        "hex": "0x00000014"
+      },
+      "p": {
+        "offset": "0x028",
+        "category": "field",
+        "dec": "9639141353904923039979046809026012240224510644742503259454894126544223802678735442941322199545077147700061934760834787308248101230365644459023150446592073",
+        "hex": "0xB80B243913CCC1D2AC056068F10188385ADA8EB5ACA093DFDBAFE39F5D4747841765F25E406F3E16FE2443AD705D7F36F88FF643D73697C4419949DB41BCC049"
+      },
+      "a": {
+        "offset": "0x068",
+        "category": "curve",
+        "dec": "1",
+        "hex": "0x1"
+      },
+      "b": {
+        "offset": "0x0A8",
+        "category": "curve",
+        "dec": "0",
+        "hex": "0x0"
+      },
+      "gx": {
+        "offset": "0x0E8",
+        "category": "generator",
+        "dec": "4613903814166119429696577406821167971645163774499019682043327030213494538193533493049691578856679354333108466765986838529606605477163191099856754482133624",
+        "hex": "0x58184AC4A9B09BD725D3381635C11B3FDA010DAD64E872FA386E1B46DB05216C15CB2FE2C5329F77F4A4137F0F5B91BED3060565E2B1FA5299935A79D3D0BA78"
+      },
+      "gy": {
+        "offset": "0x128",
+        "category": "generator",
+        "dec": "3521468031000279806241876387398981937866053227587991515566136905082530906473751110192089214709190433958327882109862961460387650131889271308175622463720393",
+        "hex": "0x433C93C26A398FF1D5F3CA2A894B8F675C297AEB10C37BDF3CC4368C51CB7CC65BECB014E6576991F0E4BEED9C61159D0B860FBA4B547816869221CE08DE8BC9"
+      },
+      "kx": {
+        "offset": "0x168",
+        "category": "public_key",
+        "dec": "9115943070793793803217108546177493293013456009143806171877810710292493847846923418474866643754633777121093635194496777485003447640027563970977306732858130",
+        "hex": "0xAE0DCD32FD73948DB51A5C95DB21B0C1CF2E4AD0FF111BC867EAE447ABC07E89F1EC856C7D03AE47A07A2A67938F147FCD9043728E7C82D00D15435B40930B12"
+      },
+      "ky": {
+        "offset": "0x1A8",
+        "category": "public_key",
+        "dec": "299091567560127519026074100988936504880710957160222942376926725629153626609589321204043645296136878702192317324679172359631365142213939438050305091264565",
+        "hex": "0x5B5EDDB696DC6BA4C3DF84F99869BFED120CFC1F3EBF096A3724EC3A3E6C01D2319DA67B420079795D92ACF6BBF5219D5D4F3091CE0F8314925955789A36035"
+      }
+    }
+  },
+  "interpretation": {
+    "layout": "BINK2002",
+    "family": "BINK2002 (Server 2003 / XP x64)",
+    "parameter_bits": 512,
+    "version_date": "2002-04-20",
+    "field": {
+      "p_bits": 512,
+      "p_mod_4": 1
+    },
+    "curve": {
+      "equation": "y^2 = x^3 + x (mod p)",
+      "j_invariant": 1728,
+      "class": "ordinary, complex multiplication by Z[i]"
+    },
+    "key_payload": {
+      "used_bits": 103,
+      "capacity_bits": 114,
+      "remaining_bits": 11
+    }
+  },
+  "validation": {
+    "verdict": "accepted",
+    "gates": [
+      {
+        "check": "checksum",
+        "pass": true,
+        "detail": "DWORDs 0x004..0x1E7 sum to 0 mod 2^32"
+      },
+      {
+        "check": "p_odd",
+        "pass": true,
+        "detail": "p is odd and greater than 3"
+      },
+      {
+        "check": "p_prime",
+        "pass": true,
+        "detail": "strong probable prime to bases 2..53 (Miller-Rabin)"
+      },
+      {
+        "check": "a_in_field",
+        "pass": true,
+        "detail": "a < p"
+      },
+      {
+        "check": "b_in_field",
+        "pass": true,
+        "detail": "b < p"
+      },
+      {
+        "check": "curve_nonsingular",
+        "pass": true,
+        "detail": "4a^3 + 27b^2 != 0 (mod p)"
+      },
+      {
+        "check": "g_in_field",
+        "pass": true,
+        "detail": "Gx < p and Gy < p"
+      },
+      {
+        "check": "g_on_curve",
+        "pass": true,
+        "detail": "Gy^2 = Gx^3 + a*Gx + b (mod p)"
+      },
+      {
+        "check": "g_not_order_2",
+        "pass": true,
+        "detail": "Gy != 0"
+      },
+      {
+        "check": "k_in_field",
+        "pass": true,
+        "detail": "Kx < p and Ky < p"
+      },
+      {
+        "check": "k_on_curve",
+        "pass": true,
+        "detail": "Ky^2 = Kx^3 + a*Kx + b (mod p)"
+      },
+      {
+        "check": "k_not_order_2",
+        "pass": true,
+        "detail": "Ky != 0"
+      }
+    ],
+    "reports": [
+      {
+        "check": "version_is_date",
+        "pass": true,
+        "detail": "20020420 reads as 2002-04-20"
+      },
+      {
+        "check": "version_is_family_stamp",
+        "pass": true,
+        "detail": "20020420 is the BINK2002 stamp"
+      },
+      {
+        "check": "hash_bits_fit_key",
+        "pass": true,
+        "detail": "0 < 31 <= 512"
+      },
+      {
+        "check": "sig_bits_fit_key",
+        "pass": true,
+        "detail": "0 < 62 <= 512"
+      },
+      {
+        "check": "bit_lengths_are_family_values",
+        "pass": true,
+        "detail": "hash 31, signature 62, auth 10, product id 20"
+      },
+      {
+        "check": "p_fills_key_width",
+        "pass": true,
+        "detail": "p has 512 of 512 bits"
+      },
+      {
+        "check": "curve_is_family_shape",
+        "pass": true,
+        "detail": "a = 1, b = 0"
+      },
+      {
+        "check": "key_payload_fits",
+        "pass": true,
+        "detail": "103 <= 114"
+      },
+      {
+        "check": "k_is_not_plus_minus_g",
+        "pass": true,
+        "detail": "K != G and K != -G"
+      }
+    ]
+  }
+}

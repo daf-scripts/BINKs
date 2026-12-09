@@ -1,0 +1,80 @@
+== BINK 82 -- BINK2002 (Server 2003 / XP x64) ==
+
+    read from the image (488 bytes, little-endian DWORDs)
+        offset  category    field             hex         decimal
+        0x000   identity    identifier        0x00000082  130
+        0x004   structure   sizeof(BINKEY)    0x000001E4  484
+        0x008   structure   header dwords     0x00000009  9
+        0x00C   integrity   checksum          0xB5398B61  3040447329
+        0x010   format      version           0x01317CC4  20020420
+        0x014   structure   key dwords        0x00000010  16
+        0x018   key_format  hash bits         0x0000001F  31
+        0x01C   key_format  signature bits    0x0000003E  62
+        0x020   key_format  auth bits         0x0000000A  10
+        0x024   key_format  product id bits   0x00000014  20
+
+    curve parameters (512-bit little-endian integers)
+        0x028   field       p  (field modulus)
+            hex : 0x8B50EF01B59C8577A5E2E8F2272EFD8009794E241E96D682E36F3C8EDA2521906C511380072C15FDB211B9AA52329FD5DD6E4A2A0989F6EF41BAC484DC2ABD51
+            dec : 7296578671400180846340488819765224221032599696154274327503058673792604932489024645402035468500749839406774778822529582585837048996841112334675208148008273
+        0x068   curve       a  (curve coefficient)
+            hex : 0x1
+            dec : 1
+        0x0A8   curve       b  (curve coefficient)
+            hex : 0x0
+            dec : 0
+        0x0E8   generator   Gx (base point x)
+            hex : 0x63D0D15B2095258099C1CEEF562470A2B047F33E0E37C48849ECC66665DD2175A010E1134429D6BA023219D3B8047D5811B77C671B86F5619CAD6A1D80819822
+            dec : 5227772111321015780185186378724461401389838650015203302651549706092755180467439665164380531103769615828715419899860401082742849422956824981581313597347874
+        0x128   generator   Gy (base point y)
+            hex : 0x15FA9753656C091F216398B49EA5CAC855E53DBCA84E8DA01A1B3F5806722A23CABA05E6443DDA28E7896A58F6B86BCC834EEABD6BBB855CC2A7A1C251A3D21F
+            dec : 1151126907155345114356142690744246053451710101245891176496132941203621694723865469418399701772737205845553807980389383148927963646671033999895601474687519
+        0x168   public_key  Kx (public key x)
+            hex : 0x5E618AE1B160ADA781FD136A4FA7A925B78C0B6E26F749A434F33EDA5DC7653EE771581C675235C805A422BADD1792C09ED500176BB80300BA53530BBCE4BD6B
+            dec : 4943135394525378761513066941942646996630904108674369673596779077435853058745531048405707407834162897708884740422690900167561316611219129119275902078074219
+        0x1A8   public_key  Ky (public key y)
+            hex : 0x809A41028405B575243630FB42E8289B91B6D006DA0E92809A514DC55B4FB58481A20E666DC339108174F7B4E860599037DE4B9E059E4F7F152B13A5442C2349
+            dec : 6735462303321596804740537199356216806938426989646803957550767635543166255178877986982448754493882586721252959635808383783210872383900712878226874328425289
+
+    interpretation (derived from the image alone)
+        layout        : BINK2002, 9-DWORD header, seven 512-bit parameters
+        family        : BINK2002 (Server 2003 / XP x64)
+        version stamp : 2002-04-20 (the layout's format stamp, not a key date)
+        field         : p has 512 bits, p mod 4 = 1
+        curve         : y^2 = x^3 + x (mod p), j-invariant 1728
+        curve class   : ordinary, complex multiplication by Z[i]
+        key payload   : hash 31 + signature 62 + auth 10 = 103 of 114 bits, 11 left for data
+
+    validation : accepted
+        gates (12 of 12 passed; one failure rejects the image)
+            pass  checksum                       DWORDs 0x004..0x1E7 sum to 0 mod 2^32
+            pass  p_odd                          p is odd and greater than 3
+            pass  p_prime                        strong probable prime to bases 2..53 (Miller-Rabin)
+            pass  a_in_field                     a < p
+            pass  b_in_field                     b < p
+            pass  curve_nonsingular              4a^3 + 27b^2 != 0 (mod p)
+            pass  g_in_field                     Gx < p and Gy < p
+            pass  g_on_curve                     Gy^2 = Gx^3 + a*Gx + b (mod p)
+            pass  g_not_order_2                  Gy != 0
+            pass  k_in_field                     Kx < p and Ky < p
+            pass  k_on_curve                     Ky^2 = Kx^3 + a*Kx + b (mod p)
+            pass  k_not_order_2                  Ky != 0
+        reports (9 of 9 passed; a failure is a note, never a rejection)
+            pass  version_is_date                20020420 reads as 2002-04-20
+            pass  version_is_family_stamp        20020420 is the BINK2002 stamp
+            pass  hash_bits_fit_key              0 < 31 <= 512
+            pass  sig_bits_fit_key               0 < 62 <= 512
+            pass  bit_lengths_are_family_values  hash 31, signature 62, auth 10, product id 20
+            pass  p_fills_key_width              p has 512 of 512 bits
+            pass  curve_is_family_shape          a = 1, b = 0
+            pass  key_payload_fits               103 <= 114
+            pass  k_is_not_plus_minus_g          K != G and K != -G
+
+    sources (7) :
+        1. en_fr_de_it_ja_office_multi-language_pack_2007_x64_x86_dvd_x12-34254.iso
+        2. en_office_2007_proofing_tools_x86_dvd_x12-70398.iso
+        3. en_office_access_2007_cd_x12-19202.iso
+        4. en_office_enterprise_2007_dvd_vl_x12-19574.iso
+        5. en_office_enterprise_2007_united_states_x86_cd_481472.iso
+        6. en_office_ultimate_2007_dvd_x12-22244.iso
+        7. en_office_ultimate_2007_united_states_x86_dvd_480625.iso

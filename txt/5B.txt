@@ -1,0 +1,94 @@
+== BINK 5B -- BINK2002 (Server 2003 / XP x64) ==
+
+    read from the image (488 bytes, little-endian DWORDs)
+        offset  category    field             hex         decimal
+        0x000   identity    identifier        0x0000005B  91
+        0x004   structure   sizeof(BINKEY)    0x000001E4  484
+        0x008   structure   header dwords     0x00000009  9
+        0x00C   integrity   checksum          0xA29A1EF4  2728009460
+        0x010   format      version           0x01317CC4  20020420
+        0x014   structure   key dwords        0x00000010  16
+        0x018   key_format  hash bits         0x0000001F  31
+        0x01C   key_format  signature bits    0x0000003E  62
+        0x020   key_format  auth bits         0x0000000A  10
+        0x024   key_format  product id bits   0x00000014  20
+
+    curve parameters (512-bit little-endian integers)
+        0x028   field       p  (field modulus)
+            hex : 0xA7C2D52EC2FE6EE9F023C2D3A413B4F00C529887A64C8195C21D24C016F2C47E591B30E27A6FD62904D555521710F7CC923C2E43D1D3BE16BDBAB61C4333E6C1
+            dec : 8786359934102436514978633891417766562160259052658042986450624118174984340932692337605038359551515406656318478331505297030190099751606005463323705066383041
+        0x068   curve       a  (curve coefficient)
+            hex : 0x1
+            dec : 1
+        0x0A8   curve       b  (curve coefficient)
+            hex : 0x0
+            dec : 0
+        0x0E8   generator   Gx (base point x)
+            hex : 0x161C664C7BA0A502CB0493ADD1ED272269A9E8B9F5048F62469FDB2F3D2390DCCB71DCC23384F4C6F72DC07B312F412E139DB6665862F04033066BEAD5972307
+            dec : 1158043681401850645625830922140272354187157644535098167256945413239268444756596404093980140597684812224718936498179974083785242935482636867615430907732743
+        0x128   generator   Gy (base point y)
+            hex : 0x380C5144BCA282870E1851B578418ED6339B20E0123B4E50494A9758C4850B3059CD9FD52A3705FA7B1FF076C10A1A6E9EA059E393D9AEA9553966EC02BA6A71
+            dec : 2935477974787981099457948141594849481501751203602641415314751811824686325001189713561611058862042518908337169145979490701235192442660449822820835501173361
+        0x168   public_key  Kx (public key x)
+            hex : 0x44B3ABABF8F0E452D2B24F2B8D63F89A720A246ADCC6FEA5CD1AB2B979311A3ABB6DE296E1F60159768B333E41EDE59FCACC9E8F9986C8A73CEA0F619950E4A6
+            dec : 3598207233336049755728485345402267878548216656271945302547031834697509569776838327330257694878049026614613051734265251666816782052063705326654727444817062
+        0x1A8   public_key  Ky (public key y)
+            hex : 0x2713E06604984280DE177771EDAFC381660F3F58877BE68CCD481E9ACC3D68885085E4936A060E62478FDDDE2707DB71D84079617505E5B79093D22E6DF9B952
+            dec : 2046662222697320726880876892159943082141709985523330392915545357354983340067789200377920213063865545819123049344758385363747768261733207129824387682384210
+
+    interpretation (derived from the image alone)
+        layout        : BINK2002, 9-DWORD header, seven 512-bit parameters
+        family        : BINK2002 (Server 2003 / XP x64)
+        version stamp : 2002-04-20 (the layout's format stamp, not a key date)
+        field         : p has 512 bits, p mod 4 = 1
+        curve         : y^2 = x^3 + x (mod p), j-invariant 1728
+        curve class   : ordinary, complex multiplication by Z[i]
+        key payload   : hash 31 + signature 62 + auth 10 = 103 of 114 bits, 11 left for data
+
+    validation : accepted
+        gates (12 of 12 passed; one failure rejects the image)
+            pass  checksum                       DWORDs 0x004..0x1E7 sum to 0 mod 2^32
+            pass  p_odd                          p is odd and greater than 3
+            pass  p_prime                        strong probable prime to bases 2..53 (Miller-Rabin)
+            pass  a_in_field                     a < p
+            pass  b_in_field                     b < p
+            pass  curve_nonsingular              4a^3 + 27b^2 != 0 (mod p)
+            pass  g_in_field                     Gx < p and Gy < p
+            pass  g_on_curve                     Gy^2 = Gx^3 + a*Gx + b (mod p)
+            pass  g_not_order_2                  Gy != 0
+            pass  k_in_field                     Kx < p and Ky < p
+            pass  k_on_curve                     Ky^2 = Kx^3 + a*Kx + b (mod p)
+            pass  k_not_order_2                  Ky != 0
+        reports (9 of 9 passed; a failure is a note, never a rejection)
+            pass  version_is_date                20020420 reads as 2002-04-20
+            pass  version_is_family_stamp        20020420 is the BINK2002 stamp
+            pass  hash_bits_fit_key              0 < 31 <= 512
+            pass  sig_bits_fit_key               0 < 62 <= 512
+            pass  bit_lengths_are_family_values  hash 31, signature 62, auth 10, product id 20
+            pass  p_fills_key_width              p has 512 of 512 bits
+            pass  curve_is_family_shape          a = 1, b = 0
+            pass  key_payload_fits               103 <= 114
+            pass  k_is_not_plus_minus_g          K != G and K != -G
+
+    sources (21) :
+        1. en_win_srv_2003_r2_datacenter_vl_cd1_x12-96003.iso
+        2. en_win_srv_2003_r2_datacenter_with_sp2_vl_cd1_x13-46616.iso
+        3. en_win_srv_2003_r2_enterprise_kn_vl_cd1_x13-01618.iso
+        4. en_win_srv_2003_r2_enterprise_kn_with_sp2_cd1_x13-13664.iso
+        5. en_win_srv_2003_r2_enterprise_vl_cd1.iso
+        6. en_win_srv_2003_r2_enterprise_with_sp2_cd1_x13-05460.iso
+        7. en_win_srv_2003_r2_standard_kn_vl_cd1_x13-01616.iso
+        8. en_win_srv_2003_r2_standard_kn_with_sp2_cd1_x13-13924.iso
+        9. en_win_srv_2003_r2_standard_vl_cd1.iso
+        10. en_win_srv_2003_r2_standard_with_sp2_cd1_x13-04790.iso
+        11. en_win_srv_2003_r2_standard_with_sp2_vl_cd1x13-46600.iso
+        12. en_win_srv_2003_web_with_sp2_vl_x13-42999.iso
+        13. en_windows_home_server_installation_disc_x86_dvd_x14-24276.iso
+        14. en_windows_server_2003_datacenter_wsp1_ia64_dvd_vl_x13-33839.iso
+        15. en_windows_server_2003_enterprise_vl.iso
+        16. en_windows_server_2003_standard_vl.iso
+        17. en_windows_server_2003_web_vl.iso
+        18. en_ws_2003_ent_sp1_vl.iso
+        19. en_ws_2003_std_sp1_vl.iso
+        20. en_ws_2003_web_sp1_vl.iso
+        21. en_ws_2003_with_sp1_itanium_vl.iso

@@ -1,0 +1,82 @@
+== BINK 2D -- BINK1998 (98/ME/NT/2000/XP x86) ==
+
+    read from the image (368 bytes, little-endian DWORDs)
+        offset  category    field             hex         decimal
+        0x000   identity    identifier        0x0000002D  45
+        0x004   structure   sizeof(BINKEY)    0x0000016C  364
+        0x008   structure   header dwords     0x00000007  7
+        0x00C   integrity   checksum          0x1E808A91  511740561
+        0x010   format      version           0x0130DFAE  19980206
+        0x014   structure   key dwords        0x0000000C  12
+        0x018   key_format  hash bits         0x0000001C  28
+        0x01C   key_format  signature bits    0x00000037  55
+
+    curve parameters (384-bit little-endian integers)
+        0x020   field       p  (field modulus)
+            hex : 0xDFB971F2B49B5E229C29A6F3B07B882646FE0BBDCF830A142744B04D7A4808E051EA8E87852DD8A5B531BAE7300DE481
+            dec : 34434335923751399698518505516722285557281631663360135021571830978812886664047949565106992641249608613800031755822209
+        0x050   curve       a  (curve coefficient)
+            hex : 0x1
+            dec : 1
+        0x080   curve       b  (curve coefficient)
+            hex : 0x0
+            dec : 0
+        0x0B0   generator   Gx (base point x)
+            hex : 0xB480B2DD636EEAD3A1CF69EF2ED9C34C3A9B0D8EBBAE5E113CC5801A8776DF2A862EC56C225BB8A77905B73B3F08F695
+            dec : 27781912721787993763805837568064263711340931435239060864256539635990160352746069412406130189835503935411239757870741
+        0x0E0   generator   Gy (base point y)
+            hex : 0xB1CB220C355923CCB337C42F150CEB04AA6CD6BF38094F6F8636B12938614F99C8EFFE17AB0079AC1A53176A4A38B2EB
+            dec : 27364922370114990533080625336285288934681289975914886077419119101693257916498416164024544331981480303244517347734251
+        0x110   public_key  Kx (public key x)
+            hex : 0x1F2E50FFB161460BEC5F757C0E2D3AE9E97CB8D02CAAA551BB5AAC93BD6E2A246B7E4D8D56745CB1BBF0210186B15803
+            dec : 4799183354431172708437474398228298037089681042678881469855476704311534306845199897373322889867450051628647190714371
+        0x140   public_key  Ky (public key y)
+            hex : 0x609EC879FF0EF10B617AFAF5F4C9208DAC4C2F743ADC165DC236A70EB817F52669A2E1E8A034CA714DCE26639094761B
+            dec : 14871217001746100747746722676908590963712532469411562675056088017233265734517784273850861476487467117022794466227739
+
+    interpretation (derived from the image alone)
+        layout        : BINK1998, 7-DWORD header, seven 384-bit parameters
+        family        : BINK1998 (98/ME/NT/2000/XP x86)
+        version stamp : 1998-02-06 (the layout's format stamp, not a key date)
+        field         : p has 384 bits, p mod 4 = 1
+        curve         : y^2 = x^3 + x (mod p), j-invariant 1728
+        curve class   : ordinary, complex multiplication by Z[i]
+        key payload   : hash 28 + signature 55 = 83 of 114 bits, 31 left for data
+
+    validation : accepted
+        gates (12 of 12 passed; one failure rejects the image)
+            pass  checksum                       DWORDs 0x004..0x16F sum to 0 mod 2^32
+            pass  p_odd                          p is odd and greater than 3
+            pass  p_prime                        strong probable prime to bases 2..53 (Miller-Rabin)
+            pass  a_in_field                     a < p
+            pass  b_in_field                     b < p
+            pass  curve_nonsingular              4a^3 + 27b^2 != 0 (mod p)
+            pass  g_in_field                     Gx < p and Gy < p
+            pass  g_on_curve                     Gy^2 = Gx^3 + a*Gx + b (mod p)
+            pass  g_not_order_2                  Gy != 0
+            pass  k_in_field                     Kx < p and Ky < p
+            pass  k_on_curve                     Ky^2 = Kx^3 + a*Kx + b (mod p)
+            pass  k_not_order_2                  Ky != 0
+        reports (9 of 9 passed; a failure is a note, never a rejection)
+            pass  version_is_date                19980206 reads as 1998-02-06
+            pass  version_is_family_stamp        19980206 is the BINK1998 stamp
+            pass  hash_bits_fit_key              0 < 28 <= 384
+            pass  sig_bits_fit_key               0 < 55 <= 384
+            pass  bit_lengths_are_family_values  hash 28, signature 55
+            pass  p_fills_key_width              p has 384 of 384 bits
+            pass  curve_is_family_shape          a = 1, b = 0
+            pass  key_payload_fits               83 <= 114
+            pass  k_is_not_plus_minus_g          K != G and K != -G
+
+    sources (11) :
+        1. en_sbs_2003_r2_cd3.iso
+        2. en_win_xp_pro_n.iso
+        3. en_windows_xp_professional_k_with_service_pack_3_x86_cd_x14-92430.iso
+        4. en_windows_xp_professional_kn_with_service_pack_3_x86_cd_x14-92432.iso
+        5. en_windows_xp_professional_n_with_service_pack_3_x86_cd_x14-92445.iso
+        6. en_windows_xp_professional_with_service_pack_3_x86_cd_x14-80428.iso
+        7. en_winxp_mce_2005_cd1.iso
+        8. en_winxp_mce_cd1.iso
+        9. en_winxp_pro_with_sp2.iso
+        10. en_winxp_sp1a_tablet_pc_cd1.iso
+        11. en_winxp_tablet_2005_cd1.iso
