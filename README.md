@@ -377,3 +377,7 @@ The two tables below give the same data in both directions. The Products column 
 | 87 | BINK2002 | `en_fr_de_it_ja_office_multi-language_pack_2007_x64_x86_dvd_x12-34254.iso`, `en_office_2007_proofing_tools_x86_dvd_x12-70398.iso`, `en_office_access_2007_cd_x12-19202.iso`, `en_office_enterprise_2007_dvd_vl_x12-19574.iso`, `en_office_enterprise_2007_united_states_x86_cd_481472.iso`, `en_office_ultimate_2007_dvd_x12-22244.iso`, `en_office_ultimate_2007_united_states_x86_dvd_480625.iso` |
 | 88 | BINK2002 | `en_fr_de_it_ja_office_multi-language_pack_2007_x64_x86_dvd_x12-34254.iso`, `en_office_2007_proofing_tools_x86_dvd_x12-70398.iso`, `en_office_access_2007_cd_x12-19202.iso`, `en_office_enterprise_2007_dvd_vl_x12-19574.iso`, `en_office_enterprise_2007_united_states_x86_cd_481472.iso`, `en_office_ultimate_2007_dvd_x12-22244.iso`, `en_office_ultimate_2007_united_states_x86_dvd_480625.iso` |
 | 89 | BINK2002 | `en_fr_de_it_ja_office_multi-language_pack_2007_x64_x86_dvd_x12-34254.iso`, `en_office_2007_proofing_tools_x86_dvd_x12-70398.iso`, `en_office_access_2007_cd_x12-19202.iso`, `en_office_enterprise_2007_dvd_vl_x12-19574.iso`, `en_office_enterprise_2007_united_states_x86_cd_481472.iso`, `en_office_ultimate_2007_dvd_x12-22244.iso`, `en_office_ultimate_2007_united_states_x86_dvd_480625.iso` |
+
+## License
+
+[The Unlicense](LICENSE): public domain, do whatever you want. This covers the compilation, the formatting and the documentation in this repo. It cannot grant rights to the underlying key material, which was extracted from Microsoft software.
