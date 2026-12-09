@@ -1,6 +1,6 @@
 # BINKs
 
-Extracted BINK (product-key public key) records, one per BINK id, for the two known layouts: BINK1998 and BINK2002.
+Extracted BINK (product-key public key) records, one per BINK id, in two layouts: BINK1998 and BINK2002.
 
 ## Layout
 
@@ -133,7 +133,7 @@ One row per BINK. Products are summarized from the ISO names in `sources`; see [
 `json/XX.json` has three top-level sections:
 
 - `extraction`: `id`, `sources`, `image_bytes`, and `fields`, which gives each header value and curve parameter with its offset, category, `dec` and `hex`.
-- `interpretation`: layout, family, field size and p mod 4, curve equation and class, and key payload bit budget. These are derived from the image alone.
+- `interpretation`: layout, family, parameter bits, version date, field size and p mod 4, curve equation, j-invariant and class, and key payload bit budget. These are derived from the image alone.
 - `validation`: `gates` (hard checks; a single failure rejects the image), `reports` (soft checks, which never reject), and the overall `verdict`.
 
 `txt/XX.txt` renders the same data as a report: the header table, the curve parameters in hex and decimal, the interpretation, the gate and report results, and the sources.
