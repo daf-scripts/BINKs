@@ -4,11 +4,16 @@
     "sources": [
       "en_win_srv_2003_r2_datacenter_x64_vl_cd1_x12-96000.iso",
       "en_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd1_x13-47474.iso",
+      "en_win_srv_2003_r2_enterprise_x64_vl_cd1.iso",
+      "en_win_srv_2003_r2_enterprise_x64_with_sp2_cd1_x13-06188.iso",
+      "en_win_srv_2003_r2_enterprise_x64_with_sp2_vl_cd1_x13-48614.iso",
       "en_win_srv_2003_r2_standard_x64_vl_cd1.iso",
       "en_win_srv_2003_r2_standard_x64_with_sp2_cd1_x13-05757.iso",
       "en_win_srv_2003_r2_standard_x64_with_sp2_vl_cd1_x13-47808.iso",
       "en_win_xp_pro_x64_vl.iso",
       "en_win_xp_pro_x64_with_sp2_vl_x13-41611.iso",
+      "en_windows_server_2003_sp2_debug_checked_build_x64.exe",
+      "en_windows_server_2003_sp2_x64_cd.iso",
       "en_ws_2003_ent_x64_vl.iso",
       "en_ws_2003_std_x64_vl.iso"
     ],

@@ -1,7 +1,9 @@
 {
   "extraction": {
     "id": "03",
-    "sources": [],
+    "sources": [
+      "en_win_nt_services_unix_1.0.exe"
+    ],
     "image_bytes": 368,
     "fields": {
       "identifier": {

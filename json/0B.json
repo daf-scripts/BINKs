@@ -1,7 +1,21 @@
 {
   "extraction": {
     "id": "0B",
-    "sources": [],
+    "sources": [
+      "cht_vs.net_2003_ent_full.exe",
+      "en_data_analyzer_2002.iso",
+      "en_great_plains_frx_65_forecaster_6.7.iso",
+      "en_mappoint_2004_cd1.iso",
+      "en_mappoint_2006_standard_cd1.iso",
+      "en_msdn_library_july2005.iso",
+      "en_office_xp_professional_cd_x10-29102.iso",
+      "en_sbs_2003_r2_cd4.iso",
+      "en_vfoxpro7.exe",
+      "en_vs.net_ent_dev_full.exe",
+      "project_2002_mui_cd1.exe",
+      "project_2002_mui_cd2.exe",
+      "project_2002_mui_cd3.exe"
+    ],
     "image_bytes": 368,
     "fields": {
       "identifier": {

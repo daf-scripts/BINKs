@@ -68,4 +68,44 @@
             pass  key_payload_fits               83 <= 114
             pass  k_is_not_plus_minus_g          K != G and K != -G
 
-    sources (0) :
+    sources (40) :
+        1. en-us_windows_server_2022_updated_oct_2026_x64_dvd_3fc7f935.iso
+        2. en_cms2002.exe
+        3. en_commerce_server_2002_enterprise.iso
+        4. en_commerce_server_2002_std.iso
+        5. en_commerce_svr_dev_2002.exe
+        6. en_content_mgmt_svr_2002_dev.iso
+        7. en_content_mgmt_svr_2002_sp1a.iso
+        8. en_disc_2_windows_essential_business_server_2008_management_server_x64_dvd_x14-73695.iso
+        9. en_disc_2_windows_sbs_2008_component_technologies_for_server_repair_with_windows_server_2008_sp2_x64_dvd_x15-66464.iso
+        10. en_fabrikam3.1.iso
+        11. en_install_disc_windows_small_business_server_2011_standard_x64_dvd_611535.iso
+        12. en_mscont_mgmnt_svr_2001.exe
+        13. en_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd1_x13-47474.iso
+        14. en_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-48610.iso
+        15. en_win_srv_2003_r2_enterprise_x64_vl_cd1.iso
+        16. en_win_srv_2003_r2_standard_x64_cd1.iso
+        17. en_windows_2003_enterprise_64bit_chk.iso
+        18. en_windows_multipoint_server_2012_premium_x64_dvd_1191600.iso
+        19. en_windows_server_2003_datacenter_wsp1_ia64_dvd_vl_x13-33839.iso
+        20. en_windows_server_2003_enterprise_64bit.iso
+        21. en_windows_server_2003_enterprise_chk.iso
+        22. en_windows_server_2003_enterprise_x64_chk.iso
+        23. en_windows_server_2003_sp2_debug_checked_build_ia64.exe
+        24. en_windows_server_2003_sp2_debug_checked_build_x64.exe
+        25. en_windows_server_2003_sp2_debug_checked_build_x86.exe
+        26. en_windows_server_2003_sp2_ia64_cd.iso
+        27. en_windows_server_2003_web.iso
+        28. en_windows_server_2003_with_sp1_enterprise_chk.iso
+        29. en_windows_server_2003_with_sp1_enterprise_ia64_chk_dvd.iso
+        30. en_windows_server_2003_with_sp1_standard.iso
+        31. en_windows_server_2008_r2_with_sp1_x64_dvd_617601.iso
+        32. en_windows_server_2008_with_sp2_x64_dvd_342336.iso
+        33. en_windows_server_2012_r2_vl_with_update_x64_dvd_6052766.iso
+        34. en_windows_server_2016_technical_preview_3_x64_dvd_6942082.iso
+        35. en_windows_server_2016_technical_preview_5_x64_dvd_8512312.iso
+        36. en_windows_server_2016_updated_feb_2018_x64_dvd_11636692.iso
+        37. en_windows_server_2016_vl_x64_dvd_11636701.iso
+        38. en_windows_storage_server_2008_embedded_basic_dvd_x86_x15-28320.iso
+        39. mu_windows_vista_sp2_x86_cd_x15-39755.iso
+        40. sctp5_sco_vhd.exe

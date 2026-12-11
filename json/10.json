@@ -1,7 +1,10 @@
 {
   "extraction": {
     "id": "10",
-    "sources": [],
+    "sources": [
+      "en_passprtsdk.exe",
+      "passport_manager.exe"
+    ],
     "image_bytes": 368,
     "fields": {
       "identifier": {

@@ -68,6 +68,56 @@
             pass  key_payload_fits               83 <= 114
             pass  k_is_not_plus_minus_g          K != G and K != -G
 
-    sources (2) :
-        1. en_crm_3_professional_cd1_x13-18486.iso
-        2. en_crm_3_smallbusiness_cd1_x13-18486.iso
+    sources (52) :
+        1. Office_XP.iso
+        2. cht_vs.net_2003_ent_full.exe
+        3. en_biztalk2004.iso
+        4. en_crm_3_professional_cd1_x13-18486.iso
+        5. en_crm_3_smallbusiness_cd1_x13-18486.iso
+        6. en_data_protection_mgr_2006.iso
+        7. en_fabrikam3.1.iso
+        8. en_msdn_library_july2005.iso
+        9. en_office_xp_pro.iso
+        10. en_office_xp_professional_cd_x10-29102.iso
+        11. en_office_xp_sp3.iso
+        12. en_officexp_sp1.exe
+        13. en_oxpsp2a.exe
+        14. en_platform_sdk_november_2001.exe
+        15. en_platformsdk_nov2002.exe
+        16. en_platformsdk_win2003.exe
+        17. en_platformsdk_windowsr2_march2006.iso
+        18. en_project_pro_2002a.iso
+        19. en_project_std_2002a.iso
+        20. en_publisher_2002a.iso
+        21. en_speech_application_sdk_1.0.iso
+        22. en_speech_application_sdk_1_1.iso
+        23. en_sql_2000_reporting_dev.iso
+        24. en_sql_2000_reporting_ent.iso
+        25. en_sql_2000_reporting_std.iso
+        26. en_vb_net_2003_std.iso
+        27. en_vbasdk_63.exe
+        28. en_visio2002_pro_sr1.iso
+        29. en_visio_2002_sp2.exe
+        30. en_visio_ent_arch_2003.iso
+        31. en_visio_ent_arch_iso.img
+        32. en_visual_foxpro_9.0.iso
+        33. en_vs.net_2003_enarch_cd1.iso
+        34. en_vs.net_2003_enarch_full.exe
+        35. en_vs.net_2003_ent_cd1.iso
+        36. en_vs.net_2003_ent_full.exe
+        37. en_vs.net_2003_pro_cd1.iso
+        38. en_vs.net_2003_pro_full.exe
+        39. en_vs.net_ent_arch_cd1_iso.img
+        40. en_vs.net_ent_arch_full.exe
+        41. en_vs.net_ent_dev_cd1_iso.img
+        42. en_vs.net_ent_dev_full.exe
+        43. en_vs.net_pro_cd1_iso.img
+        44. en_vs.net_pro_cd1_vl_iso.iso
+        45. en_vs.net_pro_full.exe
+        46. en_vs2005_extensions_for_win_workflow_foundation_beta_12.exe
+        47. en_windows_xp_service_pack_3_checked_build_x86.exe
+        48. en_windows_xp_service_pack_3_x86_cd_x14-60489.iso
+        49. en_winxp_sp2_platform_sdk.iso
+        50. en_ws_2003_sp1_sdk_april_2005.iso
+        51. july_2002_platform_sdk.exe
+        52. mu_vsnet2003sp1.exe

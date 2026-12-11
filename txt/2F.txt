@@ -68,11 +68,20 @@
             pass  key_payload_fits               83 <= 114
             pass  k_is_not_plus_minus_g          K != G and K != -G
 
-    sources (7) :
+    sources (16) :
         1. en_sbs_2003_r2_cd3.iso
         2. en_win_xp_pro_n_vl.iso
         3. en_win_xp_pro_with_sp2_vl.iso
         4. en_win_xp_tabletpc_2005_disc1_vl.iso
-        5. en_windows_xp_professional_n_with_service_pack_3_x86_cd_vl_x14-78118.iso
-        6. en_windows_xp_professional_with_service_pack_3_x86_cd_vl_x14-73974.iso
-        7. en_winxp_tablet_vl_cd1.iso
+        5. en_windows_embedded_standard_2009_x86_dvd_283454.iso
+        6. en_windows_xp_professional_n_with_service_pack_3_x86_cd_vl_x14-78118.iso
+        7. en_windows_xp_professional_with_service_pack_3_x86_cd_vl_x14-73974.iso
+        8. en_windows_xp_service_pack_3_checked_build_x86.exe
+        9. en_windows_xp_service_pack_3_x86_cd_x14-60489.iso
+        10. en_winxp_embedded_sp2_cd2.iso
+        11. en_winxp_embedded_sp2_cd3.iso
+        12. en_winxp_pro_vl_iso.img
+        13. en_winxp_sp1.iso
+        14. en_winxp_sp2.iso
+        15. en_winxp_tablet_vl_cd1.iso
+        16. windowsxp-kb835935-sp2-debug-enu.exe

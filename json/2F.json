@@ -6,9 +6,18 @@
       "en_win_xp_pro_n_vl.iso",
       "en_win_xp_pro_with_sp2_vl.iso",
       "en_win_xp_tabletpc_2005_disc1_vl.iso",
+      "en_windows_embedded_standard_2009_x86_dvd_283454.iso",
       "en_windows_xp_professional_n_with_service_pack_3_x86_cd_vl_x14-78118.iso",
       "en_windows_xp_professional_with_service_pack_3_x86_cd_vl_x14-73974.iso",
-      "en_winxp_tablet_vl_cd1.iso"
+      "en_windows_xp_service_pack_3_checked_build_x86.exe",
+      "en_windows_xp_service_pack_3_x86_cd_x14-60489.iso",
+      "en_winxp_embedded_sp2_cd2.iso",
+      "en_winxp_embedded_sp2_cd3.iso",
+      "en_winxp_pro_vl_iso.img",
+      "en_winxp_sp1.iso",
+      "en_winxp_sp2.iso",
+      "en_winxp_tablet_vl_cd1.iso",
+      "windowsxp-kb835935-sp2-debug-enu.exe"
     ],
     "image_bytes": 368,
     "fields": {

@@ -1,7 +1,15 @@
 {
   "extraction": {
     "id": "06",
-    "sources": [],
+    "sources": [
+      "en_isa_2004_ent.iso",
+      "en_unixsrvcs.exe",
+      "en_vfoxpro7.exe",
+      "en_visualfoxpro8.exe",
+      "en_win_nt_services_unix_1.0.exe",
+      "evc4.exe",
+      "visual_foxpro_7_sp1.exe"
+    ],
     "image_bytes": 368,
     "fields": {
       "identifier": {

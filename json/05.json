@@ -1,7 +1,10 @@
 {
   "extraction": {
     "id": "05",
-    "sources": [],
+    "sources": [
+      "en_vfoxpro7.exe",
+      "en_vs.net_ent_dev_full.exe"
+    ],
     "image_bytes": 368,
     "fields": {
       "identifier": {

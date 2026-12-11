@@ -70,28 +70,40 @@
             pass  key_payload_fits               103 <= 114
             pass  k_is_not_plus_minus_g          K != G and K != -G
 
-    sources (24) :
-        1. en_sbs_2003_r2_cd2.iso
-        2. en_win_srv_2003_r2_datacenter_with_sp2_vl_cd1_x13-46616.iso
-        3. en_win_srv_2003_r2_enterprise_cd1.iso
-        4. en_win_srv_2003_r2_enterprise_kn_cd1_x12-69131.iso
-        5. en_win_srv_2003_r2_enterprise_kn_with_sp2_cd1_x13-13664.iso
-        6. en_win_srv_2003_r2_enterprise_with_sp2_cd1_x13-05460.iso
-        7. en_win_srv_2003_r2_standard_kn_with_sp2_cd1_x13-13924.iso
-        8. en_win_srv_2003_r2_standard_with_sp2_cd1_x13-04790.iso
-        9. en_win_srv_2003_r2_standard_with_sp2_vl_cd1x13-46600.iso
-        10. en_win_srv_2003_web_with_sp2_vl_x13-42999.iso
-        11. en_windows_2003_enterprise_64bit_chk.iso
-        12. en_windows_home_server_installation_disc_x86_dvd_x14-24276.iso
-        13. en_windows_server_2003_enterprise.iso
-        14. en_windows_server_2003_enterprise_64bit.iso
-        15. en_windows_server_2003_enterprise_chk.iso
-        16. en_windows_server_2003_standard.iso
-        17. en_windows_server_2003_web.iso
-        18. en_windows_server_2003_with_sp1_enterprise.iso
-        19. en_windows_server_2003_with_sp1_enterprise_chk.iso
-        20. en_windows_server_2003_with_sp1_enterprise_ia64_chk_dvd.iso
-        21. en_windows_server_2003_with_sp1_enterprise_ia64_dvd.iso
-        22. en_windows_server_2003_with_sp1_standard.iso
-        23. en_windows_server_2003_with_sp1_web.iso
-        24. en_windows_xp_pro_64bit.iso
+    sources (36) :
+        1. en_fabrikam3.1.iso
+        2. en_sbs_2003_r2_cd1.iso
+        3. en_sbs_2003_r2_cd2.iso
+        4. en_sbs_2003_r2_prem_tech_cd1.iso
+        5. en_win_srv_2003_r2_datacenter_with_sp2_vl_cd1_x13-46616.iso
+        6. en_win_srv_2003_r2_enterprise_cd1.iso
+        7. en_win_srv_2003_r2_enterprise_kn_cd1_x12-69131.iso
+        8. en_win_srv_2003_r2_enterprise_kn_with_sp2_cd1_x13-13664.iso
+        9. en_win_srv_2003_r2_enterprise_with_sp2_cd1_x13-05460.iso
+        10. en_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-48610.iso
+        11. en_win_srv_2003_r2_standard_cd1.iso
+        12. en_win_srv_2003_r2_standard_kn_cd1_x12-69156.iso
+        13. en_win_srv_2003_r2_standard_kn_with_sp2_cd1_x13-13924.iso
+        14. en_win_srv_2003_r2_standard_with_sp2_cd1_x13-04790.iso
+        15. en_win_srv_2003_r2_standard_with_sp2_vl_cd1x13-46600.iso
+        16. en_win_srv_2003_web_with_sp2_vl_x13-42999.iso
+        17. en_windows_2003_enterprise_64bit_chk.iso
+        18. en_windows_home_server_installation_disc_x86_dvd_x14-24276.iso
+        19. en_windows_server_2003_enterprise.iso
+        20. en_windows_server_2003_enterprise_64bit.iso
+        21. en_windows_server_2003_enterprise_chk.iso
+        22. en_windows_server_2003_sp1.iso
+        23. en_windows_server_2003_sp1_ia64.iso
+        24. en_windows_server_2003_sp2_debug_checked_build_ia64.exe
+        25. en_windows_server_2003_sp2_debug_checked_build_x86.exe
+        26. en_windows_server_2003_sp2_ia64_cd.iso
+        27. en_windows_server_2003_sp2_x86_cd.iso
+        28. en_windows_server_2003_standard.iso
+        29. en_windows_server_2003_web.iso
+        30. en_windows_server_2003_with_sp1_enterprise.iso
+        31. en_windows_server_2003_with_sp1_enterprise_chk.iso
+        32. en_windows_server_2003_with_sp1_enterprise_ia64_chk_dvd.iso
+        33. en_windows_server_2003_with_sp1_enterprise_ia64_dvd.iso
+        34. en_windows_server_2003_with_sp1_standard.iso
+        35. en_windows_server_2003_with_sp1_web.iso
+        36. en_windows_xp_pro_64bit.iso

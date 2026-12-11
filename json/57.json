@@ -7,12 +7,20 @@
       "en_win_srv_2003_r2_enterprise_kn_vl_cd1_x13-01618.iso",
       "en_win_srv_2003_r2_enterprise_kn_with_sp2_cd1_x13-13664.iso",
       "en_win_srv_2003_r2_enterprise_with_sp2_cd1_x13-05460.iso",
+      "en_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-48610.iso",
+      "en_win_srv_2003_r2_standard_kn_cd1_x12-69156.iso",
       "en_win_srv_2003_r2_standard_kn_vl_cd1_x13-01616.iso",
       "en_win_srv_2003_r2_standard_kn_with_sp2_cd1_x13-13924.iso",
       "en_win_srv_2003_r2_standard_with_sp2_cd1_x13-04790.iso",
       "en_win_srv_2003_r2_standard_with_sp2_vl_cd1x13-46600.iso",
       "en_win_srv_2003_web_with_sp2_vl_x13-42999.iso",
-      "en_windows_home_server_installation_disc_x86_dvd_x14-24276.iso"
+      "en_windows_home_server_installation_disc_x86_dvd_x14-24276.iso",
+      "en_windows_server_2003_sp1.iso",
+      "en_windows_server_2003_sp1_ia64.iso",
+      "en_windows_server_2003_sp2_debug_checked_build_ia64.exe",
+      "en_windows_server_2003_sp2_debug_checked_build_x86.exe",
+      "en_windows_server_2003_sp2_ia64_cd.iso",
+      "en_windows_server_2003_sp2_x86_cd.iso"
     ],
     "image_bytes": 488,
     "fields": {

@@ -68,6 +68,62 @@
             pass  key_payload_fits               83 <= 114
             pass  k_is_not_plus_minus_g          K != G and K != -G
 
-    sources (2) :
-        1. en_speech_server_2004_r2_ent.iso
-        2. en_speech_server_2004_r2_std.iso
+    sources (58) :
+        1. en_ax_4.0_service_pack_1_dvd_x13-83916.iso
+        2. en_biztalk2000_acc_dev_ed_suppliers.exe
+        3. en_biztalk_accelerator_for_suppliers_sr-1.exe
+        4. en_biztalk_adapter_mqseries_1.0.exe
+        5. en_biztalk_adapter_sap_1.exe
+        6. en_biztalk_adapter_sap_2.iso
+        7. en_biztalk_server_2006_adapters_enterprise.iso
+        8. en_biztalk_server_2006_r2_line_of_business_adapters_x86_cd_x13-87459.iso
+        9. en_biztalk_server_2009_line_of_business_adapters_x86_and_x64_cd_x15-48266_.iso
+        10. en_exchange_2007_standard_and_enterprise_x64_dvd_x12-98653.iso
+        11. en_expression_studio_1_cd_x13-61288.iso
+        12. en_expression_studio_2_x86_dvd_x14-84157.iso
+        13. en_fabrikam3.1.iso
+        14. en_msdn_library_2007_04_cd1_x13-63639.iso
+        15. en_msdn_library_2007_04_dvd_x13-63638.iso
+        16. en_msdn_library_aug_2006_cd1.iso
+        17. en_msdn_library_aug_2006_dvd.iso
+        18. en_msdn_library_for_vs2005te_for_db_pro_2006_12_dvd_x13-18007.iso
+        19. en_msdn_library_may2006_cd1.iso
+        20. en_msdn_library_may2006_dvd.iso
+        21. en_msdn_vs_2005_cd1.iso
+        22. en_msdn_vs_2005_dvd.iso
+        23. en_ocs_2007_ent_cd_x13-79085.iso
+        24. en_ocs_server_2007_standard_cd_x13-79095.iso
+        25. en_office_communications_server_2007_r2_standard_enterprise_editions_x64_dvd_302459.iso
+        26. en_office_communicator_2005.iso
+        27. en_platform_sdk_june_2001.exe
+        28. en_sce_2007_dvd_x13-65235.iso
+        29. en_speech_application_sdk_1.0.iso
+        30. en_speech_application_sdk_1_1.iso
+        31. en_speech_server_2004_ent.iso
+        32. en_speech_server_2004_r2_ent.iso
+        33. en_speech_server_2004_r2_std.iso
+        34. en_speech_server_2004_std.iso
+        35. en_sql2000_sybase_migration.exe
+        36. en_system_center_essentials_2007_with_sp1_x86_dvd_x14-62014.iso
+        37. en_system_center_essentials_2010_x86_x64_dvd_516332.iso
+        38. en_system_center_virtual_machine_manager_2007_48731.iso
+        39. en_tabletpc_ink_sdk.exe
+        40. en_virtual_server_2005_r2_sp1_x64.exe
+        41. en_virtual_server_2005_r2_sp1_x86.exe
+        42. en_visual_studio_team_foundation_server_2010_x86_x64_dvd_559671.iso
+        43. en_visual_studio_team_system_2008_team_foundation_server_service_pack_1_x86_x64wow.exe
+        44. en_visual_studio_team_system_2008_team_foundation_server_standard_x86_dvd_x14-26513.iso
+        45. en_vs2005te_for_db_pro_dvd_x13-15163.iso
+        46. en_vs_2005_pro_dvd.iso
+        47. en_vs_2005_std_dvd.iso
+        48. en_vs_2005_vsta_dvd.iso
+        49. en_vs_2005_vstd_dvd.iso
+        50. en_vs_2005_vsts_dvd.iso
+        51. en_vs_2005_vstt_dvd.iso
+        52. en_windows_services_unix_3.5.iso
+        53. en_windows_storage_server_2008_embedded_basic_dvd_x86_x15-28320.iso
+        54. en_windowsservicesforunix3.0.exe
+        55. mu_system_center_virtual_machine_manager_2008_r2_workgroup_with_service_pack_1_x64_dvd_666174.iso
+        56. ork_cd.exe
+        57. vpc61_envl_standalon_cd.dmg
+        58. windows_xp_tablet_edition_sdk_17.exe

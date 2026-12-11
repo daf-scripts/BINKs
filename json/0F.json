@@ -1,7 +1,15 @@
 {
   "extraction": {
     "id": "0F",
-    "sources": [],
+    "sources": [
+      "en_cms2002.exe",
+      "en_commerce_server_2002_enterprise.iso",
+      "en_commerce_server_2002_std.iso",
+      "en_commerce_svr_dev_2002.exe",
+      "en_content_mgmt_svr_2002_dev.iso",
+      "en_content_mgmt_svr_2002_sp1a.iso",
+      "en_mscont_mgmnt_svr_2001.exe"
+    ],
     "image_bytes": 368,
     "fields": {
       "identifier": {

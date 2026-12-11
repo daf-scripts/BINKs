@@ -2,6 +2,8 @@
   "extraction": {
     "id": "67",
     "sources": [
+      "en_windows_server_2003_sp2_debug_checked_build_x64.exe",
+      "en_windows_server_2003_sp2_x64_cd.iso",
       "en_windows_xp_professional_x64.iso",
       "en_windows_xp_professional_x64_chk.iso"
     ],

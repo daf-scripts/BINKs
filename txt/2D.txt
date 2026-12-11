@@ -68,15 +68,28 @@
             pass  key_payload_fits               83 <= 114
             pass  k_is_not_plus_minus_g          K != G and K != -G
 
-    sources (11) :
-        1. en_sbs_2003_r2_cd3.iso
-        2. en_win_xp_pro_n.iso
-        3. en_windows_xp_professional_k_with_service_pack_3_x86_cd_x14-92430.iso
-        4. en_windows_xp_professional_kn_with_service_pack_3_x86_cd_x14-92432.iso
-        5. en_windows_xp_professional_n_with_service_pack_3_x86_cd_x14-92445.iso
-        6. en_windows_xp_professional_with_service_pack_3_x86_cd_x14-80428.iso
-        7. en_winxp_mce_2005_cd1.iso
-        8. en_winxp_mce_cd1.iso
-        9. en_winxp_pro_with_sp2.iso
-        10. en_winxp_sp1a_tablet_pc_cd1.iso
-        11. en_winxp_tablet_2005_cd1.iso
+    sources (24) :
+        1. en_rail_qfe_for_windows_xp_sp3_x86_439642.exe
+        2. en_sbs_2003_r2_cd3.iso
+        3. en_win_xp_pro_n.iso
+        4. en_windows_embedded_standard_2009_x86_dvd_283454.iso
+        5. en_windows_xp_mode_vhd_for_n_sku_x86_x64_444435.exe
+        6. en_windows_xp_mode_x86_x64_439180.exe
+        7. en_windows_xp_professional_k_with_service_pack_3_x86_cd_x14-92430.iso
+        8. en_windows_xp_professional_kn_with_service_pack_3_x86_cd_x14-92432.iso
+        9. en_windows_xp_professional_n_with_service_pack_3_x86_cd_x14-92445.iso
+        10. en_windows_xp_professional_with_service_pack_3_x86_cd_x14-80428.iso
+        11. en_windows_xp_service_pack_3_checked_build_x86.exe
+        12. en_windows_xp_service_pack_3_x86_cd_x14-60489.iso
+        13. en_winxp_embedded_sp2_cd2.iso
+        14. en_winxp_embedded_sp2_cd3.iso
+        15. en_winxp_mce_2004.iso
+        16. en_winxp_mce_2005_cd1.iso
+        17. en_winxp_mce_cd1.iso
+        18. en_winxp_pro_with_sp2.iso
+        19. en_winxp_pro_x86_build2600_iso.img
+        20. en_winxp_sp1.iso
+        21. en_winxp_sp1a_tablet_pc_cd1.iso
+        22. en_winxp_sp2.iso
+        23. en_winxp_tablet_2005_cd1.iso
+        24. windowsxp-kb835935-sp2-debug-enu.exe

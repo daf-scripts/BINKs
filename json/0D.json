@@ -2,7 +2,21 @@
   "extraction": {
     "id": "0D",
     "sources": [
-      "POSREADY.iso"
+      "POSREADY.iso",
+      "en_office_communicator_2005.iso",
+      "en_office_communicator_2007_cd_x13-78478.iso",
+      "en_sbs_2003_r2_cd3.iso",
+      "en_vs.net_ent_dev_full.exe",
+      "en_wince.net_4.2_cd1.iso",
+      "en_windows_embedded_posready_2009_x86_dvd_283454.iso",
+      "en_windows_embedded_standard_2009_x86_dvd_283454.iso",
+      "en_winxp_embedded_sp2_cd1.iso",
+      "en_winxp_embedded_sp2_cd2.iso",
+      "en_winxp_embedded_sp2_cd3.iso",
+      "en_winxp_sp1.iso",
+      "win_ce.net_platform_4.1_cd1.exe",
+      "win_xp_embedded.exe",
+      "windowsxp-kb835935-sp2-debug-enu.exe"
     ],
     "image_bytes": 368,
     "fields": {

@@ -2,10 +2,14 @@
   "extraction": {
     "id": "68",
     "sources": [
+      "en_win_srv_2003_r2_enterprise_x64_cd1.iso",
+      "en_win_srv_2003_r2_enterprise_x64_with_sp2_cd1_x13-06188.iso",
       "en_win_srv_2003_r2_standard_x64_cd1.iso",
       "en_win_srv_2003_r2_standard_x64_with_sp2_cd1_x13-05757.iso",
       "en_windows_server_2003_enterprise_x64.iso",
       "en_windows_server_2003_enterprise_x64_chk.iso",
+      "en_windows_server_2003_sp2_debug_checked_build_x64.exe",
+      "en_windows_server_2003_sp2_x64_cd.iso",
       "en_windows_server_2003_standard_x64.iso"
     ],
     "image_bytes": 488,

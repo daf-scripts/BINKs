@@ -1,0 +1,103 @@
+== BINK 00000000-d46327a5 -- BINK1998 (98/ME/NT/2000/XP x86) ==
+
+    read from the image (368 bytes, little-endian DWORDs)
+        offset  category    field             hex         decimal
+        0x000   identity    identifier        0x00000000  0
+        0x004   structure   sizeof(BINKEY)    0x0000016C  364
+        0x008   structure   header dwords     0x00000007  7
+        0x00C   integrity   checksum          0x64791EB7  1685659319
+        0x010   format      version           0x0130DFAE  19980206
+        0x014   structure   key dwords        0x0000000C  12
+        0x018   key_format  hash bits         0x00000023  35
+        0x01C   key_format  signature bits    0x00000045  69
+
+    curve parameters (384-bit little-endian integers)
+        0x020   field       p  (field modulus)
+            hex : 0xBA644035B9103CAB0154347B4CC9953EF652DB899DB5A78616FB81275951B343D75B1C9E2C640D4F40C95E7FB93E89F1
+            dec : 28688293616765795404141427476803815352899912533728694325464374376776313457785622361119232589082131818578591461837297
+        0x050   curve       a  (curve coefficient)
+            hex : 0x1
+            dec : 1
+        0x080   curve       b  (curve coefficient)
+            hex : 0x0
+            dec : 0
+        0x0B0   generator   Gx (base point x)
+            hex : 0x7B71BD8B7764CC6B27AB4DCE3D8C6CF8DFC2ABAFA15DF9EE7788D5BCCD7B305635DD01DE946745EFB568C9E2DE134D39
+            dec : 18999816458520350299014628291870504329073391058325678653840191278128672378485029664052827205905352913351648904170809
+        0x0E0   generator   Gy (base point y)
+            hex : 0x2EFF904ADFBE2476DF41C232357132BB506EB7E026ACCFE9A677C9DA729F33AF422322314E0D35E87CE0F1EBE50593DD
+            dec : 7233699725243644729688547165924232430035643592445942846958231777803539836627943189850381859836033366776176689124317
+        0x110   public_key  Kx (public key x)
+            hex : 0x2E70A313384F6E43DEBBA92F830EBDF02BDF4AA5EC090B522BCD667F51C8B63B8775057501E60DF0DDF585D06C0216DC
+            dec : 7147768390112741602848314103078506234267895391544114241891627778383312460777957307647946308927283757886117119137500
+        0x140   public_key  Ky (public key y)
+            hex : 0x855AFA78B6FAF5349D898D56988C34B5F8CFF92D4CE6E9E478F19388439734F89240053C7AAD174E7D12FEAA84F27F5E
+            dec : 20525272195909974311677173484301099561025532568381820845650748498800315498040161314197178524020516408371544778243934
+
+    interpretation (derived from the image alone)
+        layout        : BINK1998, 7-DWORD header, seven 384-bit parameters
+        family        : BINK1998 (98/ME/NT/2000/XP x86)
+        version stamp : 1998-02-06 (the layout's format stamp, not a key date)
+        field         : p has 384 bits, p mod 4 = 1
+        curve         : y^2 = x^3 + x (mod p), j-invariant 1728
+        curve class   : ordinary, complex multiplication by Z[i]
+        key payload   : hash 35 + signature 69 = 104 of 114 bits, 10 left for data
+
+    validation : accepted
+        gates (12 of 12 passed; one failure rejects the image)
+            pass  checksum                       DWORDs 0x004..0x16F sum to 0 mod 2^32
+            pass  p_odd                          p is odd and greater than 3
+            pass  p_prime                        strong probable prime to bases 2..53 (Miller-Rabin)
+            pass  a_in_field                     a < p
+            pass  b_in_field                     b < p
+            pass  curve_nonsingular              4a^3 + 27b^2 != 0 (mod p)
+            pass  g_in_field                     Gx < p and Gy < p
+            pass  g_on_curve                     Gy^2 = Gx^3 + a*Gx + b (mod p)
+            pass  g_not_order_2                  Gy != 0
+            pass  k_in_field                     Kx < p and Ky < p
+            pass  k_on_curve                     Ky^2 = Kx^3 + a*Kx + b (mod p)
+            pass  k_not_order_2                  Ky != 0
+        reports (8 of 9 passed; a failure is a note, never a rejection)
+            pass  version_is_date                19980206 reads as 1998-02-06
+            pass  version_is_family_stamp        19980206 is the BINK1998 stamp
+            pass  hash_bits_fit_key              0 < 35 <= 384
+            pass  sig_bits_fit_key               0 < 69 <= 384
+            FAIL  bit_lengths_are_family_values  hash 35, signature 69; BINK1998 images carry hash 28, signature 55
+            pass  p_fills_key_width              p has 384 of 384 bits
+            pass  curve_is_family_shape          a = 1, b = 0
+            pass  key_payload_fits               104 <= 114
+            pass  k_is_not_plus_minus_g          K != G and K != -G
+
+    sources (32) :
+        1. en-us_windows_server_2022_updated_oct_2026_x64_dvd_3fc7f935.iso
+        2. en_disc_2_windows_essential_business_server_2008_management_server_x64_dvd_x14-73695.iso
+        3. en_disc_2_windows_sbs_2008_component_technologies_for_server_repair_with_windows_server_2008_sp2_x64_dvd_x15-66464.iso
+        4. en_fabrikam3.1.iso
+        5. en_sbs_2003_r2_cd3.iso
+        6. en_vfoxpro7.exe
+        7. en_vs.net_ent_dev_full.exe
+        8. en_win_adv_svr_1.2.iso
+        9. en_win_srv_2003_r2_datacenter_x64_with_sp2_vl_cd1_x13-47474.iso
+        10. en_win_srv_2003_r2_enterprise_with_sp2_vl_cd1_x13-48610.iso
+        11. en_win_srv_2003_r2_enterprise_x64_vl_cd1.iso
+        12. en_windows_2003_enterprise_64bit_chk.iso
+        13. en_windows_multipoint_server_2012_premium_x64_dvd_1191600.iso
+        14. en_windows_server_2003_datacenter_wsp1_ia64_dvd_vl_x13-33839.iso
+        15. en_windows_server_2003_enterprise_64bit.iso
+        16. en_windows_server_2003_enterprise_chk.iso
+        17. en_windows_server_2003_enterprise_x64_chk.iso
+        18. en_windows_server_2003_sp2_debug_checked_build_ia64.exe
+        19. en_windows_server_2003_sp2_debug_checked_build_x64.exe
+        20. en_windows_server_2003_sp2_debug_checked_build_x86.exe
+        21. en_windows_server_2003_sp2_ia64_cd.iso
+        22. en_windows_server_2003_web.iso
+        23. en_windows_server_2003_with_sp1_enterprise_chk.iso
+        24. en_windows_server_2003_with_sp1_enterprise_ia64_chk_dvd.iso
+        25. en_windows_server_2003_with_sp1_standard.iso
+        26. en_windows_server_2008_with_sp2_x64_dvd_342336.iso
+        27. en_windows_server_2012_r2_vl_with_update_x64_dvd_6052766.iso
+        28. en_windows_server_2016_technical_preview_3_x64_dvd_6942082.iso
+        29. en_windows_server_2016_updated_feb_2018_x64_dvd_11636692.iso
+        30. en_windows_storage_server_2008_embedded_basic_dvd_x86_x15-28320.iso
+        31. mu_windows_vista_sp2_x86_cd_x15-39755.iso
+        32. sctp5_sco_vhd.exe

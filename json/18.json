@@ -1,7 +1,12 @@
 {
   "extraction": {
     "id": "18",
-    "sources": [],
+    "sources": [
+      "en_expression_studio_1_cd_x13-61288.iso",
+      "en_expression_studio_2_x86_dvd_x14-84157.iso",
+      "en_virtual_pc_702.iso",
+      "vpc701_enu.dmg"
+    ],
     "image_bytes": 368,
     "fields": {
       "identifier": {
